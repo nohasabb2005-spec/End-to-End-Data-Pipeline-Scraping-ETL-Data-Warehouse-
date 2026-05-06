@@ -55,10 +55,12 @@ project/
 ├── logs/               # Logs du pipeline
 ├── init.sql            # Initialisation DB
 ├──warehouse/
-|    |        # Chargement Data Warehouse
+|    |--Dockerfile
+|____|__pipeline.py        # Chargement Data Warehouse
 ├── docker-compose.yml  # Orchestration
 ├── requirements.txt
 └── README.md
+|__.gitignore
 ```
 
 ---
