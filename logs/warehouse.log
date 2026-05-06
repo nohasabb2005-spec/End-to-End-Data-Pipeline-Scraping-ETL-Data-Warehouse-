@@ -1,0 +1,54 @@
+2026-05-06 13:22:37,490 - INFO - Connexion DB OK
+2026-05-06 13:22:37,497 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:22:37,518 - INFO - 495 lignes chargées
+2026-05-06 13:22:45,390 - INFO - Connexion DB OK
+2026-05-06 13:22:45,492 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:22:45,530 - INFO - 495 lignes chargées
+2026-05-06 13:22:54,034 - INFO - Connexion DB OK
+2026-05-06 13:22:54,040 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:22:54,156 - INFO - 495 lignes chargées
+2026-05-06 13:23:00,825 - INFO - Connexion DB OK
+2026-05-06 13:23:00,857 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:23:00,884 - INFO - 495 lignes chargées
+2026-05-06 13:23:06,701 - INFO - Connexion DB OK
+2026-05-06 13:23:06,707 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:23:06,725 - INFO - 495 lignes chargées
+2026-05-06 13:23:12,017 - INFO - Connexion DB OK
+2026-05-06 13:23:12,034 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:23:12,081 - INFO - 495 lignes chargées
+2026-05-06 13:23:18,554 - INFO - Connexion DB OK
+2026-05-06 13:23:18,561 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:23:18,598 - INFO - 495 lignes chargées
+2026-05-06 13:23:28,268 - INFO - Connexion DB OK
+2026-05-06 13:23:28,273 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:23:28,286 - INFO - 495 lignes chargées
+2026-05-06 13:23:46,026 - INFO - Connexion DB OK
+2026-05-06 13:23:46,032 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:23:46,085 - INFO - 495 lignes chargées
+2026-05-06 13:24:17,577 - INFO - Connexion DB OK
+2026-05-06 13:24:17,654 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:24:17,708 - INFO - 495 lignes chargées
+2026-05-06 13:25:12,562 - INFO - Connexion DB OK
+2026-05-06 13:25:12,569 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:25:12,588 - INFO - 495 lignes chargées
+2026-05-06 13:26:16,385 - INFO - Connexion DB OK
+2026-05-06 13:26:16,399 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:26:16,426 - INFO - 495 lignes chargées
+2026-05-06 13:27:19,605 - INFO - Connexion DB OK
+2026-05-06 13:27:19,612 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:27:19,624 - INFO - 495 lignes chargées
+2026-05-06 13:28:22,485 - INFO - Connexion DB OK
+2026-05-06 13:28:22,498 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:28:22,526 - INFO - 495 lignes chargées
+2026-05-06 13:29:25,442 - INFO - Connexion DB OK
+2026-05-06 13:29:25,448 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:29:25,466 - INFO - 495 lignes chargées
+2026-05-06 13:30:27,983 - INFO - Connexion DB OK
+2026-05-06 13:30:27,989 - INFO - Fichier silver utilisé: data/silver/clean.csv
+2026-05-06 13:30:28,004 - INFO - 495 lignes chargées
+2026-05-06 13:36:50,557 - INFO - Tables BI vidées (Truncate Cascade)
+2026-05-06 13:36:50,852 - INFO - BI schema chargé via APPEND
+2026-05-06 13:36:51,422 - INFO - Validation : 495 lignes en DB
+2026-05-06 13:46:03,876 - INFO - Tables BI vidées (Truncate Cascade)
+2026-05-06 13:46:04,157 - INFO - BI schema chargé via APPEND
+2026-05-06 13:46:04,495 - INFO - Validation : 495 lignes en DB

@@ -1,0 +1,9 @@
+selenium
+pandas
+beautifulsoup4
+webdriver_manager
+sqlalchemy
+dotenv
+psycopg2-binary
+numpy
+lxml

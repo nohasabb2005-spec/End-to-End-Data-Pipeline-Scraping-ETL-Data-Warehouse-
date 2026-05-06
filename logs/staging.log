@@ -1,0 +1,63 @@
+2026-05-06 13:12:33,066 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:12:33,169 - INFO - 495 lignes après nettoyage
+2026-05-06 13:12:37,504 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:12:37,524 - INFO - 495 lignes après nettoyage
+2026-05-06 13:12:42,263 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:12:42,283 - INFO - 495 lignes après nettoyage
+2026-05-06 13:12:47,000 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:12:47,083 - INFO - 495 lignes après nettoyage
+2026-05-06 13:12:52,657 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:12:52,708 - INFO - 495 lignes après nettoyage
+2026-05-06 13:12:59,469 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:12:59,513 - INFO - 495 lignes après nettoyage
+2026-05-06 13:13:05,301 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:13:05,319 - INFO - 495 lignes après nettoyage
+2026-05-06 13:13:15,301 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:13:15,317 - INFO - 495 lignes après nettoyage
+2026-05-06 13:13:30,456 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:13:30,478 - INFO - 495 lignes après nettoyage
+2026-05-06 13:13:59,351 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:13:59,375 - INFO - 495 lignes après nettoyage
+2026-05-06 13:22:34,388 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:22:34,445 - INFO - 495 lignes après nettoyage
+2026-05-06 13:22:38,427 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:22:38,499 - INFO - 495 lignes après nettoyage
+2026-05-06 13:22:44,219 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:22:44,283 - INFO - 495 lignes après nettoyage
+2026-05-06 13:22:51,757 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:22:51,894 - INFO - 495 lignes après nettoyage
+2026-05-06 13:22:58,194 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:22:58,245 - INFO - 495 lignes après nettoyage
+2026-05-06 13:23:04,137 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:23:04,210 - INFO - 495 lignes après nettoyage
+2026-05-06 13:23:11,137 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:23:11,234 - INFO - 495 lignes après nettoyage
+2026-05-06 13:23:21,056 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:23:21,133 - INFO - 495 lignes après nettoyage
+2026-05-06 13:23:36,834 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:23:36,849 - INFO - 495 lignes après nettoyage
+2026-05-06 13:24:04,672 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:24:04,692 - INFO - 495 lignes après nettoyage
+2026-05-06 13:24:58,178 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:24:58,214 - INFO - 495 lignes après nettoyage
+2026-05-06 13:26:01,274 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:26:01,291 - INFO - 495 lignes après nettoyage
+2026-05-06 13:27:07,537 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:27:07,588 - INFO - 495 lignes après nettoyage
+2026-05-06 13:28:10,856 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:28:10,885 - INFO - 495 lignes après nettoyage
+2026-05-06 13:29:14,083 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:29:14,139 - INFO - 495 lignes après nettoyage
+2026-05-06 13:30:16,361 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:30:16,379 - INFO - 495 lignes après nettoyage
+2026-05-06 13:31:19,113 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:31:19,172 - INFO - 495 lignes après nettoyage
+2026-05-06 13:36:47,709 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:36:47,732 - INFO - 495 lignes après nettoyage
+2026-05-06 13:36:48,091 - ERROR - Erreur lors de l'insertion : invalid input syntax for type numeric: "75 m²"
+LINE 4: ...t neuf à vendre à Almaz',5852,'Almaz, Casablanca','75 m²','2...
+                                                             ^
+
+2026-05-06 13:46:01,089 - INFO - Fichier utilisé: data/bronze/avito4.csv
+2026-05-06 13:46:01,201 - INFO - 495 lignes prêtes pour insertion après nettoyage numérique
+2026-05-06 13:46:01,861 - INFO - STAGING DONE SUCCESSFULLY

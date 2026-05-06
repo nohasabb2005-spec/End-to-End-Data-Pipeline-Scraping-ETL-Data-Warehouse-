@@ -1,0 +1,80 @@
+services:
+
+  postgres:
+    image: postgres:15
+    container_name: etl_db
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+      - pgdata:/var/lib/postgresql/data
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin
+    restart: always
+    ports:
+      - "5050:80"
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD}
+    depends_on:
+      - postgres
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+
+  extract:
+    build:
+      context: .
+      dockerfile: extract/Dockerfile
+    container_name: extract_service
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: on-failure
+
+  staging:
+    build:
+      context: .
+      dockerfile: staging/Dockerfile
+    container_name: staging_service
+    depends_on:
+      - extract
+      - postgres
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: on-failure
+
+  clean:
+    build:
+      context: .
+      dockerfile: clean/Dockerfile
+    container_name: clean_service
+    depends_on:
+      - staging
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: on-failure
+
+  warehouse:
+    build:
+      context: .
+      dockerfile: warehouse/Dockerfile
+    container_name: warehouse_service
+    depends_on:
+      - clean
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: on-failure
+
+volumes:
+  pgdata:
+  pgadmin_data:
